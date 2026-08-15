@@ -3,8 +3,7 @@
 A Streamlit application that estimates real-time traffic density from a single
 traffic-camera image using a custom Canny edge detection pipeline, and
 dynamically allocates green-signal time based on that density. The system
-also detects ambulances / emergency vehicles in the frame (via SSDLite
-object detection + EAST text detection + OCR) and prioritizes them with a
+also detects ambulances in the frame and prioritizes them with a
 green-light override.
 
 ## How it works
